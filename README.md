@@ -10,7 +10,7 @@
 
 - 🔭 **Now:** technologist at UCLM, building Java/Spring Boot tools for quantum-software research: [QSauron](https://github.com/AlarcosQuantumTesting/QSauron), QuTe and QuMu.
 - 📄 **Papers (first author):** *QSauron* at JISBD 2026 · *An Integrated Model for Representing Quantum Software Projects* at CLEI 2026.
-- 🌱 **Next:** MSc in AI at VIU · open to graduate roles in 2027 (Poland, Portugal, Spain, UAE, UK).
+- 🌱 **Next:** MSc in AI at VIU.
 
 <p>
 <img src="https://img.shields.io/badge/Java-0B0B0C?style=flat-square&logo=openjdk&logoColor=8DB0FF" alt="Java"/>
